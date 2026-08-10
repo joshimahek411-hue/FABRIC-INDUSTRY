@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fabric Industry Business Website</title>
+  <style>
+   
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+   
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background: linear-gradient(to right, #003366, #922a50,rgb(200, 255, 0),orange);
+      color: #fff;
+    }
+    header .logo { 
+        font-size: 
+        20px; font-weight: bold; 
+    }
+    header nav ul { 
+        list-style: none;
+         display: flex;
+          gap: 20px; 
+        }
+    header nav ul li a {
+         text-decoration: none; 
+         color: #fff;
+          font-weight: 500;
+    }
+    header button {
+  background: #e91e63;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+  header button:hover {
+  background: linear-gradient(45deg, #e91e63, #ff9800);
+  color: #fff;
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 0 20px rgba(233,30,99,0.7); 
+}
+    .hero {
+    background: url('https://img.freepik.com/premium-photo/pieces-fabric-with-different-colors-patterns_1375-48337.jpg') no-repeat center center/cover;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff; 
+    text-align: center;
+    }
+    .hero-text h1 { 
+        font-size: 40px;
+         margin-bottom: 20px;
+         }
+
+    .hero-text button {
+  background: #e91e63;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.hero-text button:hover {
+  background: linear-gradient(45deg, #e91e63, #ff9800); 
+  color: #fff;
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 0 20px rgba(233,30,99,0.7);
+}
+    
+    .about {
+      padding: 50px;
+       text-align: center;
+    }
+    .about h2 {
+         margin-bottom: 20px; 
+         color: #e91e63; 
+        }
+    .about p {
+         max-width: 600px;
+          margin: auto;
+           line-height: 1.6;
+         }
+
+  
+    .services {
+      display: flex;
+      justify-content: center;
+      text-align: center;
+      object-fit: cover;
+      border-radius: 8px;
+      gap: 10px;
+      padding: 40px; 
+      background: #f9f9f9;
+    }
+   
+     .service-box {
+      display: inline-block;
+      height: 150px;
+      margin: 10px;
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      
+    }
+    .service-box :hover{
+      height:150px;
+        background-color: #333;
+    }
+    .service-card {
+      background: #fff; 
+      padding: 20px;
+      width: 200px; 
+      text-align: center; 
+      border-radius: 6px;
+      border: 1px solid #ddd;
+      margin: 10px;
+    }
+    .service-card:hover{
+      width:220px;
+      background-color: #9aa4a9;
+    }
+.service-card img {
+   width: 100px;
+   height: 150px;
+   object-fit: cover;
+   border-radius: 6px;
+   margin-bottom: 10px;
+   }
+   
+   .service-card h3 {
+         color: #e91e63;
+          margin-bottom: 10px; 
+        }
+
+    .pricing {
+      display: flex;
+      justify-content: center;
+      text-align: center;
+      border-radius: 8px;
+      gap: 10px;
+      padding: 40px;
+      flex: wrap;
+      object-fit: cover;
+    }
+    
+   
+    .price-card {
+      background: #fff;
+      padding: 40px;
+      border: 1px solid #ddd;
+      width: 220px; 
+      text-align: center; 
+      border-radius: 8px;
+      margin: 10px;
+    }
+    
+    .price-card img{
+   width: 100px;
+   height: 150px;
+   object-fit: cover;
+   border-radius: 6px;
+   margin-bottom: 10px;
+   }
+    
+    .price-card h3 { 
+        color: #e91e63;
+         margin-bottom: 10px;
+         }
+    .price-card button {
+  background: #e91e63;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+.price-card:hover{
+  width: 250px;
+  background-color: #baabab;
+}
+
+.price-card button:hover {
+  background: linear-gradient(45deg, #e91e63, #ff9800); 
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 0 20px rgba(233,30,99,0.7);
+}
+    footer {
+      background: #222; 
+      color: #fff;
+       text-align: center;
+      padding: 20px;
+       margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    
+    <div class="logo">
+  <img src="https://copilot.microsoft.com/th/id/BCO.6816fa28-6a8f-4ca5-978b-6e6e66e36f60.png" alt="Fabric Industry Logo" width="120" height="100">
+  FABRIC - Most Trusted
+</div>
+
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Pages</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="quote-btn">Free Quote</button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>The Textile Collection for the Classy</h1>
+      <button>Learn More</button>
+      <button>Contact Us</button>
+    </div>
+  </section>
+
+ 
+  <section class="about">
+    <h2>Construct Something Innovative Together</h2>
+    <p>We have 58 Years Experience in fabric production, global exportation and client support. Our goal is to deliver exceptional quality and trusted products.</p>
+  </section>
+
+  <section class="services">
+    <div class="service-card">
+        <img src="https://img.freepik.com/premium-photo/dyeing-fabrics-textile-dyeing-factory_124507-77624.jpg?w=2000" alt="fabric dyeing">
+      <h3>Fabric Dyeing</h3>
+      <p>High quality dyeing services.</p>
+    </div>
+    <div class="service-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.IccMNZ0O_7pwQRamTROeaAHaEO?r=0&pid=Api&P=0&h=180" alt="stitch febric">
+      <h3>Stitch Fabric</h3>
+      <p>Professional stitching solutions.</p>
+    </div>
+    <div class="service-card">
+        <img src="https://i.pinimg.com/originals/04/2f/4f/042f4f31223eae38eaeb8361ad0bd193.jpg" alt="synthetic wools">
+      <h3>Synthetics Wool</h3>
+      <p>Durable synthetic wool fabrics.</p>
+    </div>
+    <div class="service-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.7nOrl1VHHVoG5w0EkaaqKQHaHa?r=0&pid=Api&P=0&h=180" alt="cotton valvet">
+      <h3>Cotton Velvet</h3>
+      <p>Soft and premium cotton velvet.</p>
+    </div>
+  </section>
+
+  
+  <section class="pricing">
+    <div class="price-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.E61QFSCgz14rr3EUmIzfDgHaE8?r=0&pid=Api&P=0&h=180" alt="Polyester fabrics">
+      <h3>Polyester Fabrics</h3>
+      <p>$59.99</p>
+      <button>Purchase Now</button>
+    </div>
+    <div class="price-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.FaJ9wNZK43rByP5BuiCl6QHaEJ?r=0&pid=Api&P=0&h=180" alt="materials fabrics">
+      <h3>Materials Fabrics</h3>
+      <p>$199.99</p>
+      <button>Purchase Now</button>
+    </div>
+    <div class="price-card">
+        <img src="https://raydarmagazine.com/wp-content/uploads/2023/04/What-is-Cotton-RAYDAR-scaled.jpg" alt="cotton fabrics">
+      <h3>Cotton Fabrics</h3>
+      <p>$99.99</p>
+      <button>Purchase Now</button>
+    </div>
+  </section>
+
+
+  <footer>
+    <p>© 2026 Fabric Industry | Contact Us | Gallery | Services</p>
+  </footer>
+
+</body>
+</html>
